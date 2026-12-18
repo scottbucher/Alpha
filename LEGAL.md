@@ -1,76 +1,152 @@
+# Alpha Bot: Terms of Service and Privacy Policy
+
+Last updated: 18 December 2026
+
+Alpha Bot ("the bot") is a Discord bot run by Scott Bucher ("we"). These terms and this policy
+cover the bot in every server it is in. The published copy is
+[github.com/scottbucher/Alpha, LEGAL.md](https://github.com/scottbucher/Alpha/blob/master/LEGAL.md).
+
 # Terms of Service
 
-## Usage Agreement
+## Agreement
 
-By inviting the bot or using its features, you are agreeing to the below mentioned Terms of Service and Privacy Policy.
+By adding the bot to a server, or by using its commands, buttons or other features, you agree to
+these Terms of Service and to the Privacy Policy below. If you do not agree, do not use the bot,
+and remove it from any server you manage.
 
-You acknowledge that you have the privilege to use the bot freely on any Discord server you share with it, that you can invite it to any server that you have "Manage Server" rights for and that this privilege might get revoked for you, if you're subject of breaking the terms and/or policy of this bot, or the Terms of Service, Privacy Policy and/or Community Guidelines of Discord Inc.
+You may use the bot in any server you share with it, and add it to any server where you have the
+"Manage Server" permission. We may end that access for anyone who breaks these terms, or who
+breaks Discord's [Terms of Service](https://discord.com/terms) or
+[Community Guidelines](https://discord.com/guidelines).
 
-Through inviting or interacting with the bot it may collect specific data as described in its [Privacy Policy](#privacy-policy). The intended usage of this data is for core functionalities of the bot such as command handling, server settings, and user settings.
+## Age
 
-## Intended Age
+You may use the bot only if you are old enough to use Discord under Discord's Terms of Service
+in your country.
 
-The bot may not be used by individuals under the minimal age described in Discord's Terms of Service.
+## Acceptable use
 
-Do not provide any age-restricted content (as defined in Discord's safety policies) to the bot. Age-restricted content includes but is not limited to content and discussion related to:
+Do not use the bot to:
 
--   Sexually explicit material such as pornography or sexually explicit text
--   Violent content
--   Illegal, dangerous, and regulated goods such as firearms, tactical gear, alcohol, or drug use
--   Gambling-adjacent or addictive behavior
+- harass, threaten or target other people, including through reports, suggestions or quotes;
+- submit content that is illegal, sexually explicit, or otherwise against Discord's rules;
+- disrupt the bot, for example by automating commands, evading its limits, or looking for ways
+  to earn XP that its rules do not intend;
+- get at data about other people or servers that the bot does not show you.
 
-Content submitted to the bot through the use of commands arguments, text inputs, image inputs, or otherwise must adhere to the above conditions. Violating these conditions may result in your account being reported to Discord Inc for further action.
+Text you give the bot (a suggestion, a report, a quote, a command's options) must follow these
+rules. We may remove content, reset XP, or block a user or a server from the bot when they are
+broken, and may report serious cases to Discord.
+
+## Server administrators
+
+If you add the bot to a server, you are responsible for how it is set up there: which channels
+it posts in, which roles it gives, and whether its server log is on. Tell your members when you
+turn on features that record what they do, such as the server log.
+
+## Availability
+
+The bot is provided free of charge and as it is, with no promise that it will always be
+available, free of errors, or keep any particular feature. XP, levels, rewards and other data
+have no monetary value and may be changed, reset or lost.
+
+To the extent the law allows, we are not liable for any loss or damage that comes from using the
+bot or from being unable to use it.
 
 ## Affiliation
 
-The bot is not affiliated with, supported by, or made by Discord Inc.
+The bot is not affiliated with, endorsed by, or made by Discord Inc.
 
-Any direct connection to Discord or any of its trademark objects is purely coincidental. We do not claim to have the copyright ownership of any of Discord's assets, trademarks or other intellectual property.
+## Changes
 
-## Liability
-
-The owner(s) of the bot may not be made liable for individuals breaking these Terms at any given time. We have faith in the end users being truthful about their information and not misusing this bot or the services of Discord Inc in a malicious way.
-
-We reserve the right to update these terms at our own discretion, giving you a 1-week (7 days) period to opt out of these terms if you're not agreeing with the new changes.
-
-You may opt out by removing the bot from any server you have the rights for.
+We may change these terms or the privacy policy. The date at the top shows the latest change,
+and a change that matters is announced in the support server at least 7 days before it takes
+effect. If you do not agree with a change, stop using the bot and remove it from your servers.
 
 ## Contact
 
-People may get in contact through the official support server of the bot.
-
-Other ways of support may be provided but aren't guaranteed.
+Reach us in the [support server](https://discord.gg/c9kQktCbsE).
 
 # Privacy Policy
 
-## Usage of Data
+## What the bot stores
 
-The bot may use stored data, as defined below, for different features including but not limited to:
+**About a server the bot is in**
 
--   Command handling
--   Providing server and user preferences
+- The server's ID and the settings its administrators choose: channels, roles, time zone,
+  reward roles, join roles, role menus and XP events.
 
-The bot may share non-sensitive data with 3rd party sites or services, including but not limited to:
+**About a member of a server the bot is in**
 
--   Aggregate/statistical data (ex: total number of server or users)
--   Discord generated IDs needed to tie 3rd party data to Discord or user-provided data
+- Their Discord user ID, for every record below.
+- Their XP in that server, the times they last earned it, and a daily count of the messages
+  and voice minutes that earned it. The bot counts messages; it does not store their text for
+  XP.
+- A record of their membership: nickname, roles, and whether the account is a bot. It is used
+  for the leaderboard and the server log, and deleted when they leave the server.
+- Suggestions they submit: the text, who submitted it, who voted which way, and a moderator's
+  decision and note.
 
-Personally identifiable (other than IDs) or sensitive information will not be shared with 3rd party sites or services.
+**Message content**
 
-## Updating Data
+The bot reads messages in servers it is in to give XP and to answer a small set of phrases. It
+does not keep them, with one exception: in a server whose administrators turned on the message
+part of the server log, the text of each message, with its author's ID, username and avatar, is
+kept for up to 24 hours, so that an edit or a delete can be shown in that server's log channel.
 
-The bot's data may be updated when using specific commands.
+**What the bot posts**
 
-Updating data can require the input of an end user, and data that can be seen as sensitive, such as content of a message, may need to be stored when using certain commands.
+Level-up messages, quotes, reports, suggestions and server log entries are posted as messages in
+the server's own channels. Those messages are stored by Discord, not by us, and the server's
+moderators control them.
 
-## Temporarily Stored Data
+**Technical records**
 
-The bot may keep stored data in an internal caching mechanic for a certain amount of time. After this time period, the cached information will be dropped and only be re-added when required.
+Logs of commands and errors, which hold IDs, are kept for a limited time to run and fix the
+bot. Short-lived records (cooldowns, rate limits, who is in a voice channel)
+expire on their own, within minutes to a day.
 
-Data may be dropped from cache pre-maturely through actions such as removing the bot from the server.
+The bot does not store email addresses, IP addresses, passwords, payment details or direct
+messages.
 
-## Removal of Data
+## How it is used
 
-Manual removal of the data can be requested through the official support server. Discord IDs such as user, guild, role, etc. may be stored even after the removal of other data in order to properly identify bot specific statistics since those IDs are public and non-sensitive.
+Only to provide the bot's features: XP and levels, leaderboards, reward roles, suggestions,
+reports, role menus and the server log. Overall figures that identify no one, such as the
+number of servers the bot is in, may be shown publicly.
 
-For security reasons we will ask you to provide us with proof of ownership to the data you wish to be removed. Only a server owner may request manual removal of server data.
+## Sharing
+
+We do not sell data, and do not share it with advertisers or data brokers. Data is processed by
+Discord, through which the bot works, and by the hosting provider whose server the bot and its
+encrypted backups are kept on. We may disclose data when the law requires it.
+
+## How long it is kept
+
+- A member's XP and statistics are kept while the bot runs, including after the member leaves
+  a server, so that they are still there if the member returns.
+- A server's settings and its members' XP are kept after the bot is removed from the server, so
+  that they are still there if the bot is added again.
+- Message text for the server log: up to 24 hours.
+- Backups: encrypted, and kept for a limited time.
+
+## Your choices
+
+- **See or delete your data.** Ask in the [support server](https://discord.gg/c9kQktCbsE). We
+  will ask you to show the request comes from your own account, and will answer within 30 days.
+- **A server's data.** The server's owner can ask for it to be deleted in the same way.
+- **Suggestions.** You can withdraw a suggestion of yours while it is open.
+- **Stop collection.** A server's administrators can turn features off or remove the bot. A
+  member who does not want to be recorded by a server's bot should raise it with that server.
+
+Deleted data can remain in encrypted backups until those are removed.
+
+## Security
+
+Access to the bot's database is limited to the bot and its operator, and backups are encrypted.
+No system is perfectly secure, and we cannot promise that data will never be exposed.
+
+## Changes and contact
+
+As in the Terms of Service above: changes are dated at the top and announced in the support
+server, where you can also reach us with any question about this policy.
