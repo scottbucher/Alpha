@@ -437,4 +437,26 @@ describe('ExperienceUtils', () => {
             });
         });
     });
+
+    describe('getAverageMessageXp', () => {
+        it('should return 20 for regular member with default multiplier', () => {
+            const regularMember = createMockGuildMember();
+            expect(ExperienceUtils.getAverageMessageXp(regularMember)).toBe(20);
+        });
+
+        it('should apply nitro boost multiplier', () => {
+            const premiumMember = createMockGuildMember({
+                premiumSince: new Date('2023-01-01'),
+            });
+            expect(ExperienceUtils.getAverageMessageXp(premiumMember)).toBe(24);
+        });
+
+        it('should combine event multiplier and nitro boost without floating-point drift', () => {
+            const premiumMember = createMockGuildMember({
+                premiumSince: new Date('2023-01-01'),
+            });
+            expect(ExperienceUtils.getAverageMessageXp(premiumMember, 2)).toBe(48);
+            expect(ExperienceUtils.getAverageMessageXp(premiumMember, 3)).toBe(72);
+        });
+    });
 });

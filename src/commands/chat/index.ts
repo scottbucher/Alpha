@@ -2,6 +2,7 @@ export { DevCommand } from './dev-command.js';
 export { HelpCommand } from './help-command.js';
 export { InfoCommand } from './info-command.js';
 export { XpCommand } from './xp-command.js';
+export { ProgressCommand } from './progress-command.js';
 export { LeaderboardCommand } from './leaderboard-command.js';
 export { EditChannelCommand } from './edit-channel-command.js';
 export { RewardAddRoleCommand } from './reward-add-role-command.js';

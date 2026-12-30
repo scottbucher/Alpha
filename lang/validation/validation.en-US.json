@@ -57,7 +57,8 @@
             "noJoinRoles": "There are no join roles set for this server!",
             "unsupportedChannelType": "Unsupported channel type! Please try again.",
             "noRewardsToClaim": "You have no rewards to claim!",
-            "cannotViewBotXp": "Bots are not eligible for XP!"
+            "cannotViewBotXp": "Bots are not eligible for XP!",
+            "invalidLevel": "Please enter a valid level greater than 0!"
         }
     },
     "refs": {

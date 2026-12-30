@@ -47,31 +47,11 @@ export class XpCommand implements Command {
         let hasIncreasedMultiplier =
             multiplierBreakdown.totalMultiplier > ExperienceUtils.DEFAULT_XP_MULTIPLIER;
 
-        let xpMultiplier = Lang.getRef('info', 'terms.xpMultiplierBreakdown', data.lang, {
-            TOTAL_MULTIPLIER_LINE: hasIncreasedMultiplier
-                ? Lang.getRef('info', 'terms.totalMultiplier', data.lang, {
-                      TOTAL_MULTIPLIER: FormatUtils.formatMultiplier(
-                          multiplierBreakdown.totalMultiplier
-                      ),
-                  })
-                : `${FormatUtils.formatMultiplier(multiplierBreakdown.totalMultiplier)}x`,
-            EVENT_MULTIPLIER_LINE:
-                multiplierBreakdown.eventMultiplier !== undefined
-                    ? Lang.getRef('info', 'terms.eventMultiplier', data.lang, {
-                          EVENT_MULTIPLIER: FormatUtils.formatMultiplier(
-                              multiplierBreakdown.eventMultiplier
-                          ),
-                      })
-                    : '',
-            NITRO_XP_BOOST_LINE:
-                multiplierBreakdown.nitroMultiplier !== undefined
-                    ? Lang.getRef('info', 'terms.nitroXPBoost', data.lang, {
-                          NITRO_XP_BOOST_PERCENT: FormatUtils.formatMultiplierPercent(
-                              (multiplierBreakdown.nitroMultiplier - 1) * 100
-                          ),
-                      })
-                    : '',
-        });
+        let xpMultiplier = FormatUtils.formatXpMultiplierBreakdown(
+            multiplierBreakdown,
+            data.lang,
+            ExperienceUtils.DEFAULT_XP_MULTIPLIER
+        );
 
         const totalBars = 10;
 

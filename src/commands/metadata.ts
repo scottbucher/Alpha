@@ -100,6 +100,21 @@ export const ChatCommandMetadata: {
             },
         ],
     },
+    PROGRESS: {
+        type: ApplicationCommandType.ChatInput,
+        name: Lang.getRef('commands', 'chatCommands.progress', Language.Default),
+        name_localizations: Lang.getRefLocalizationMap('commands', 'chatCommands.progress'),
+        description: Lang.getRef('commands', 'commandDescs.progress', Language.Default),
+        description_localizations: Lang.getRefLocalizationMap('commands', 'commandDescs.progress'),
+        dm_permission: false,
+        default_member_permissions: undefined,
+        options: [
+            {
+                ...Args.LEVEL_OPTION,
+                required: false,
+            },
+        ],
+    },
     LEADERBOARD: {
         type: ApplicationCommandType.ChatInput,
         name: Lang.getRef('commands', 'chatCommands.leaderboard', Language.Default),

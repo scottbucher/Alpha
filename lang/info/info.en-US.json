@@ -137,6 +137,38 @@
                 ],
                 "thumbnail": "{{USER_AVATAR}}"
             },
+            "levelProgress": {
+                "title": "{{USER_NAME}}'s Progress to Level {{TARGET_LEVEL}}",
+                "fields": [
+                    {
+                        "name": "Current Level",
+                        "value": "{{CURRENT_LEVEL}}",
+                        "inline": true
+                    },
+                    {
+                        "name": "Target Level",
+                        "value": "{{TARGET_LEVEL}}",
+                        "inline": true
+                    },
+                    {
+                        "name": "XP Needed",
+                        "value": "{{XP_NEEDED}}"
+                    },
+                    {
+                        "name": "{{REF:terms.xpMultiplier}}",
+                        "value": "{{XP_MULTIPLIER}}"
+                    },
+                    {
+                        "name": "Estimated Voice Chat Time",
+                        "value": "{{VOICE_ESTIMATE}}"
+                    },
+                    {
+                        "name": "Estimated Text Messages (Average)",
+                        "value": "{{TEXT_ESTIMATE}}"
+                    }
+                ],
+                "thumbnail": "{{USER_AVATAR}}"
+            },
             "quote": {
                 "title": "Quote from {{QUOTE_USER}}",
                 "description": "{{QUOTE_MESSAGE}}",
@@ -484,6 +516,17 @@
             "baseXpPerMinute": "\n - Base XP per minute: **{{BASE_XP}}**",
             "xpFromAdditionalUsers": "\n - XP per minute from additional users: **{{EXTRA_XP}}**",
             "voiceXpPerMinuteBreakdown": "{{TOTAL_XP_LINE}}{{BASE_XP_LINE}}{{EXTRA_XP_LINE}}",
+            "xpNeededValue": "**{{REMAINING_XP}}** XP ({{CURRENT_XP}} / {{TARGET_XP}} XP)",
+            "xpNeededAlreadyReached": "**0** XP (Already reached level **{{TARGET_LEVEL}}**! {{CURRENT_XP}} / {{TARGET_XP}} XP)",
+            "voiceMinutesEstimate": "**{{MINUTES}}** {{UNIT}} (at **{{XP_PER_MINUTE}}** XP/min{{VOICE_CONTEXT}})",
+            "voiceMinutesEstimateWithDuration": "**{{MINUTES}}** {{UNIT}} ({{DURATION}}) (at **{{XP_PER_MINUTE}}** XP/min{{VOICE_CONTEXT}})",
+            "voiceEstimateContextInChannel": " with {{MEMBERS}} in voice",
+            "voiceEstimateContextSolo": " solo",
+            "textMessagesEstimate": "**{{MESSAGES}}** {{UNIT}} (~**{{AVERAGE_XP}}** XP/msg avg)",
+            "minuteSingular": "minute",
+            "minutePlural": "minutes",
+            "messageSingular": "message",
+            "messagePlural": "messages",
             "xpLeaderboard": "XP Leaderboard",
             "rewardList": "Reward List",
             "role": "Role",
