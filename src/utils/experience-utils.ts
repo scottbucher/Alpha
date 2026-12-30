@@ -158,6 +158,24 @@ export abstract class ExperienceUtils {
     }
 
     /**
+     * Calculate the average XP earned per eligible message for a guild member
+     * @param guildMember The guild member to calculate average message XP for
+     * @param multiplier The base multiplier for the message XP (defaults to 1)
+     * @returns Average XP amount per eligible message with multipliers applied
+     */
+    public static getAverageMessageXp(
+        guildMember: GuildMember,
+        multiplier: number = this.DEFAULT_XP_MULTIPLIER
+    ): number {
+        const averageBaseXp = (textXpMin + textXpMax) / 2;
+        return (
+            Math.round(
+                averageBaseXp * this.getXpMultiplierForGuildMember(guildMember, multiplier) * 100
+            ) / 100
+        );
+    }
+
+    /**
      * Generate base random XP amount for messages without any multipliers
      * @returns Random XP amount within configured text XP range
      */

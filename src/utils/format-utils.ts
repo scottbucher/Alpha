@@ -145,4 +145,40 @@ export class FormatUtils {
     public static formatMultiplierPercent(multiplier: number): string {
         return `${this.formatMultiplier(multiplier)}%`;
     }
+
+    public static formatXpMultiplierBreakdown(
+        multiplierBreakdown: {
+            eventMultiplier?: number;
+            nitroMultiplier?: number;
+            totalMultiplier: number;
+        },
+        langCode: Locale,
+        defaultMultiplier: number = 1
+    ): string {
+        let hasIncreasedMultiplier = multiplierBreakdown.totalMultiplier > defaultMultiplier;
+
+        return Lang.getRef('info', 'terms.xpMultiplierBreakdown', langCode, {
+            TOTAL_MULTIPLIER_LINE: hasIncreasedMultiplier
+                ? Lang.getRef('info', 'terms.totalMultiplier', langCode, {
+                      TOTAL_MULTIPLIER: this.formatMultiplier(multiplierBreakdown.totalMultiplier),
+                  })
+                : `${this.formatMultiplier(multiplierBreakdown.totalMultiplier)}x`,
+            EVENT_MULTIPLIER_LINE:
+                multiplierBreakdown.eventMultiplier !== undefined
+                    ? Lang.getRef('info', 'terms.eventMultiplier', langCode, {
+                          EVENT_MULTIPLIER: this.formatMultiplier(
+                              multiplierBreakdown.eventMultiplier
+                          ),
+                      })
+                    : '',
+            NITRO_XP_BOOST_LINE:
+                multiplierBreakdown.nitroMultiplier !== undefined
+                    ? Lang.getRef('info', 'terms.nitroXPBoost', langCode, {
+                          NITRO_XP_BOOST_PERCENT: this.formatMultiplierPercent(
+                              (multiplierBreakdown.nitroMultiplier - 1) * 100
+                          ),
+                      })
+                    : '',
+        });
+    }
 }
